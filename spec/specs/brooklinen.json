@@ -1,0 +1,46 @@
+{
+ "slug": "brooklinen",
+ "co": "Brooklinen",
+ "theme": "light",
+ "accent": "#1f3a5f",
+ "source": "https://www.brooklinen.com/",
+ "title": "175k reviews, read out loud.",
+ "intro": "A spec short-form series for Brooklinen: real reviews read over slow, tactile shots of the product. The line is from brooklinen.com.",
+ "slides": [
+  {
+   "k": "Spec",
+   "h": "175k+ 5-star reviews *don't lie.*"
+  },
+  {
+   "k": "Series",
+   "h": "Read them *out loud.*",
+   "p": "One review per video, voiced, over the bed being made."
+  },
+  {
+   "k": "Shot list",
+   "h": "Texture *first.*",
+   "list": [
+    "Sheets pulled taut",
+    "The fold",
+    "Light through the window",
+    "The review, on screen"
+   ]
+  },
+  {
+   "h": "Make the bed *the hero.*"
+  },
+  {
+   "k": "Cutdowns",
+   "h": "One shoot, *three lengths.*",
+   "mono": [
+    "6s",
+    "15s",
+    "30s"
+   ]
+  },
+  {
+   "h": "Don't lie, *just read.*",
+   "p": "Spec by Ethan Beirne."
+  }
+ ]
+}

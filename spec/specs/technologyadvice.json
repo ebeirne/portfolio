@@ -1,0 +1,41 @@
+{
+ "slug": "technologyadvice",
+ "co": "TechnologyAdvice",
+ "theme": "light",
+ "accent": "#0a66ff",
+ "source": "https://technologyadvice.com/",
+ "title": "163 categories, one buyer's guide at a time.",
+ "intro": "A spec AI explainer series for TechnologyAdvice: one software category per video, built from the site's buyer's guides. Lines are from technologyadvice.com.",
+ "slides": [
+  {
+   "k": "Spec",
+   "h": "Expert B2B software reviews *and insights.*"
+  },
+  {
+   "big": "163",
+   "h": "categories of B2B technology"
+  },
+  {
+   "k": "Series",
+   "h": "One category. *60 seconds.*",
+   "list": [
+    "What it does",
+    "Who needs it",
+    "The one question to ask before buying"
+   ]
+  },
+  {
+   "h": "Our most popular *buyer's guides.*",
+   "p": "Each one becomes a video."
+  },
+  {
+   "k": "AI episode",
+   "h": "I tried it *myself.*",
+   "p": "Every AI video is a real workflow on screen, not a summary."
+  },
+  {
+   "h": "Trending B2B *technology.*",
+   "p": "Spec by Ethan Beirne."
+  }
+ ]
+}

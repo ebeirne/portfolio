@@ -1,0 +1,38 @@
+{
+ "slug": "dorsia",
+ "co": "Dorsia",
+ "theme": "dark",
+ "accent": "#c9a15e",
+ "source": "https://dorsia.com/",
+ "title": "The most desirable tables, in the feed.",
+ "intro": "A spec social plan for Dorsia: the table you can't get, shown for five seconds. Lines are from dorsia.com.",
+ "slides": [
+  {
+   "k": "Spec",
+   "h": "The most desirable *tables.*"
+  },
+  {
+   "h": "Cultural events, *and experiences.*"
+  },
+  {
+   "k": "Format",
+   "h": "Five seconds *at the table.*",
+   "list": [
+    "The door",
+    "The table",
+    "The first plate",
+    "Gone"
+   ]
+  },
+  {
+   "h": "From New York, LA and Miami to *Dubai and St Tropez.*"
+  },
+  {
+   "h": "All at your *fingertips.*"
+  },
+  {
+   "h": "Back in *2027.*",
+   "p": "Spec by Ethan Beirne."
+  }
+ ]
+}

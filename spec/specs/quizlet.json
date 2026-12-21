@@ -1,0 +1,50 @@
+{
+ "slug": "quizlet",
+ "co": "Quizlet",
+ "theme": "light",
+ "accent": "#4255ff",
+ "source": "https://quizlet.com/",
+ "title": "Ten videos a week, one study habit each.",
+ "intro": "A spec UGC series for Quizlet: each video is one study trick shown on a real set, built to be cross-posted to TikTok, Reels and Shorts. Lines are from quizlet.com.",
+ "slides": [
+  {
+   "k": "Spec series",
+   "h": "Study exactly what's *on your test.*"
+  },
+  {
+   "k": "Format",
+   "h": "One trick. *One set.* 20 seconds.",
+   "list": [
+    "0 to 3s: the panic (\"test tomorrow\")",
+    "3 to 15s: the trick, on a real set",
+    "15 to 20s: the score"
+   ]
+  },
+  {
+   "h": "Create your own *flashcards.*",
+   "p": "Then turn them into a game."
+  },
+  {
+   "k": "Week one",
+   "h": "Ten hooks, *ready.*",
+   "list": [
+    "\"How many hearts does an octopus have?\"",
+    "I made my study set in 30 seconds",
+    "Blast mode before a quiz"
+   ]
+  },
+  {
+   "k": "Cross-post",
+   "h": "One cut. *Three feeds.*",
+   "mono": [
+    "TikTok",
+    "Reels",
+    "Shorts"
+   ]
+  },
+  {
+   "h": "Study exactly what you *need.*",
+   "p": "Spec by Ethan Beirne. I make and edit vertical video with my own pipeline."
+  }
+ ]
+}

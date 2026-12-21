@@ -1,0 +1,36 @@
+{
+ "slug": "lemonade",
+ "co": "Lemonade",
+ "theme": "light",
+ "accent": "#ff0083",
+ "source": "https://www.lemonade.com/",
+ "title": "Instant everything, in nine seconds.",
+ "intro": "A spec short-form series for Lemonade: the brand's speed promise, timed on screen. Lines are from lemonade.com.",
+ "slides": [
+  {
+   "k": "Spec",
+   "h": "Instant everything. Incredible prices. *Big heart.*"
+  },
+  {
+   "k": "Series",
+   "h": "Put a *timer* on it.",
+   "p": "Every video races the clock against the old way of buying insurance."
+  },
+  {
+   "big": "$30/mo",
+   "h": "as low as",
+   "p": "Say it with the timer still running."
+  },
+  {
+   "h": "An insurance company built for *the 21st century.*"
+  },
+  {
+   "h": "The (Almost) *5 Star* Insurance Company.",
+   "p": "The \"almost\" is the joke. Lean into it."
+  },
+  {
+   "h": "Pay *monthly.*",
+   "p": "Spec by Ethan Beirne."
+  }
+ ]
+}

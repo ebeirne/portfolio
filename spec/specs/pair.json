@@ -1,0 +1,34 @@
+{
+ "slug": "pair",
+ "co": "Pair Eyewear",
+ "theme": "light",
+ "accent": "#ff5a5f",
+ "source": "https://paireyewear.com/",
+ "title": "One pair of glasses, infinite posts.",
+ "intro": "A spec social format for Pair: one base frame, a new top frame every beat. Lines are from paireyewear.com.",
+ "slides": [
+  {
+   "k": "Spec",
+   "h": "One pair of glasses, *infinite possibilities.*"
+  },
+  {
+   "k": "Format",
+   "h": "One face. *Ten tops.* Ten seconds.",
+   "p": "Snap, snap, snap, cut on every click."
+  },
+  {
+   "h": "Magnetically snap on *bold patterns.*"
+  },
+  {
+   "big": "250K+",
+   "h": "five-star reviews"
+  },
+  {
+   "h": "Hand-assembled in *the U.S.A.*"
+  },
+  {
+   "h": "Starting at $80, *including Rx.*",
+   "p": "Spec by Ethan Beirne."
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "slug": "beli",
+ "co": "Beli",
+ "theme": "light",
+ "accent": "#0e7c66",
+ "source": "https://beliapp.com/",
+ "title": "Your list, ranked.",
+ "intro": "A spec social format for Beli: friends rank the same restaurant on camera and the app settles it. Lines are from beliapp.com.",
+ "slides": [
+  {
+   "k": "Spec",
+   "h": "Track and share your favorite restaurants *with your friends.*"
+  },
+  {
+   "k": "Format",
+   "h": "Same spot. *Two rankings.*",
+   "list": [
+    "Friend A ranks it",
+    "Friend B ranks it",
+    "The Beli list settles it"
+   ]
+  },
+  {
+   "h": "Of everywhere you've been and *want to try.*"
+  },
+  {
+   "k": "Series",
+   "h": "The *NYC* list, one block at a time.",
+   "p": "Ten spots per neighborhood, ranked by people who live there."
+  },
+  {
+   "h": "Restaurant list *keeping.*",
+   "p": "Make the list the star of every post."
+  },
+  {
+   "h": "Welcome to *Beli.*",
+   "p": "Spec by Ethan Beirne."
+  }
+ ]
+}

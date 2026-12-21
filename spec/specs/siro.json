@@ -1,0 +1,34 @@
+{
+ "slug": "siro",
+ "co": "Siro",
+ "theme": "light",
+ "accent": "#111111",
+ "source": "https://siro.ai/",
+ "title": "Sales teams still run on guesswork.",
+ "intro": "A spec marketing associate plan for Siro: field-sales stories told by the reps themselves. Lines are from siro.ai.",
+ "slides": [
+  {
+   "k": "Spec",
+   "h": "Most sales teams today still run on *guesswork.*"
+  },
+  {
+   "h": "Generic *playbooks.*",
+   "p": "The problem in two words."
+  },
+  {
+   "h": "Record every customer conversation and use AI to *improve your business.*"
+  },
+  {
+   "k": "Series",
+   "h": "The *door.*",
+   "p": "One in-person sales rep, one conversation, what the coaching changed."
+  },
+  {
+   "h": "A win for every person *on your team.*"
+  },
+  {
+   "h": "Built for *adoption.*",
+   "p": "Spec by Ethan Beirne."
+  }
+ ]
+}

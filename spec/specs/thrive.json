@@ -1,0 +1,46 @@
+{
+ "slug": "thrive",
+ "co": "Thrive Market",
+ "theme": "light",
+ "accent": "#2f6b3c",
+ "source": "https://thrivemarket.com/",
+ "title": "Make back the fee: an ad test plan.",
+ "intro": "A spec performance creative plan for Thrive Market: three hooks built from homepage lines, one variable changed at a time. Lines are from thrivemarket.com.",
+ "slides": [
+  {
+   "k": "Hook A",
+   "h": "Tired of inflated *grocery prices?*"
+  },
+  {
+   "k": "Hook B",
+   "h": "Make back the annual membership fee *in savings.*"
+  },
+  {
+   "k": "Hook C",
+   "h": "Shop by your lifestyle, *skip the label reading.*"
+  },
+  {
+   "k": "Test plan",
+   "h": "Change *one* thing at a time.",
+   "mono": [
+    "Hook",
+    "Format",
+    "Length",
+    "CTA"
+   ]
+  },
+  {
+   "k": "Weekly report",
+   "h": "What won, what lost, *what's next.*",
+   "list": [
+    "Hook rate",
+    "Hold rate",
+    "Cost per member"
+   ]
+  },
+  {
+   "h": "Organic, healthy grocery *delivery.*",
+   "p": "Spec by Ethan Beirne."
+  }
+ ]
+}

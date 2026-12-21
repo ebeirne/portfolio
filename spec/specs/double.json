@@ -1,0 +1,41 @@
+{
+ "slug": "double",
+ "co": "Double",
+ "theme": "dark",
+ "accent": "#7aa2ff",
+ "source": "https://doublehq.com/",
+ "title": "Your fully automated close, on screen.",
+ "intro": "A spec product video plan for Double: the month-end close shown as a screen recording that runs itself. Lines are from doublehq.com.",
+ "slides": [
+  {
+   "k": "Spec",
+   "h": "Your fully automated *close is here.*"
+  },
+  {
+   "h": "Review what's flagged and sign off. *That's it.*"
+  },
+  {
+   "k": "45-second product video",
+   "h": "The close, *running itself.*",
+   "list": [
+    "Agents pull every statement",
+    "Agents code the bank feeds",
+    "Agents reconcile and flag variances"
+   ]
+  },
+  {
+   "big": "10 days",
+   "h": "faster close",
+   "p": "Springstead Solutions, per Double's site."
+  },
+  {
+   "big": "1,000 hrs",
+   "h": "saved per month",
+   "p": "Attivo Partners, per Double's site."
+  },
+  {
+   "h": "Reviewing is your first task *(and only task).*",
+   "p": "Spec by Ethan Beirne. I cut screen recordings with my own pipeline."
+  }
+ ]
+}

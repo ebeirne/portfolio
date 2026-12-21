@@ -1,0 +1,39 @@
+{
+ "slug": "comfy",
+ "co": "Comfy",
+ "theme": "dark",
+ "accent": "#f2c94c",
+ "source": "https://www.comfy.org/",
+ "title": "Control every parameter, on the page too.",
+ "intro": "A spec web design direction for Comfy: the site as a node graph you can read. Lines are from comfy.org.",
+ "slides": [
+  {
+   "k": "Spec",
+   "h": "Professional control of *visual AI.*"
+  },
+  {
+   "h": "Control over every model, every parameter, *every output.*"
+  },
+  {
+   "k": "Page idea",
+   "h": "The page *is* a graph.",
+   "mono": [
+    "Load",
+    "Model",
+    "Prompt",
+    "Output"
+   ]
+  },
+  {
+   "h": "Runs on your *own machine.*"
+  },
+  {
+   "h": "No GPU needed. *Run workflows from any browser.*"
+  },
+  {
+   "k": "How I build",
+   "h": "Shipped through *GitHub.*",
+   "p": "I build and ship my own sites with Claude Code. Spec by Ethan Beirne."
+  }
+ ]
+}

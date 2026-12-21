@@ -1,0 +1,39 @@
+{
+ "slug": "finch",
+ "co": "Finch",
+ "theme": "dark",
+ "accent": "#d4ff5a",
+ "source": "https://www.finchlegal.com/",
+ "title": "Intake to settlement, handled, on camera.",
+ "intro": "A spec four-a-week video plan for Finch: show the work a personal-injury firm never has to see again. Lines are from finchlegal.com.",
+ "slides": [
+  {
+   "k": "Spec",
+   "h": "Intake to settlement, *handled.*"
+  },
+  {
+   "h": "White glove operations for *personal injury firms.*"
+  },
+  {
+   "k": "Four a week",
+   "h": "One for *each* job you take off their plate.",
+   "list": [
+    "Mon: intake",
+    "Tue: records",
+    "Wed: follow-ups",
+    "Thu: settlement"
+   ]
+  },
+  {
+   "h": "People who know PI handle the work that needs *a human.*"
+  },
+  {
+   "h": "No new software *to learn.*",
+   "p": "So the videos show the result, not a dashboard."
+  },
+  {
+   "h": "Our AI handles the stuff that eats *at your day.*",
+   "p": "Spec by Ethan Beirne. Shot on a phone, edited in my own pipeline."
+  }
+ ]
+}

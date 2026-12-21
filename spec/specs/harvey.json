@@ -1,0 +1,39 @@
+{
+ "slug": "harvey",
+ "co": "Harvey",
+ "theme": "dark",
+ "accent": "#e8e2d0",
+ "source": "https://www.harvey.ai/",
+ "title": "One platform, one room.",
+ "intro": "A spec brand partnership event idea for Harvey: put the agents in the room with the lawyers. Lines are from harvey.ai.",
+ "slides": [
+  {
+   "k": "Spec",
+   "h": "AI for legal and *professional services.*"
+  },
+  {
+   "h": "One platform for all *legal AI work.*"
+  },
+  {
+   "k": "Event idea",
+   "h": "The *live* matter.",
+   "p": "A small dinner where one real workflow runs start to finish on screen."
+  },
+  {
+   "h": "Orchestrate legal work *with agents.*"
+  },
+  {
+   "k": "Run of show",
+   "h": "Arrive. Watch. *Ask.*",
+   "list": [
+    "Arrival and partner welcome",
+    "Live workflow, 15 minutes",
+    "Questions over dinner"
+   ]
+  },
+  {
+   "h": "AI agents designed for *legal work.*",
+   "p": "Spec by Ethan Beirne."
+  }
+ ]
+}

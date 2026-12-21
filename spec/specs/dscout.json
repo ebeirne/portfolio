@@ -1,0 +1,40 @@
+{
+ "slug": "dscout",
+ "co": "Dscout",
+ "theme": "dark",
+ "accent": "#ff6a3d",
+ "source": "https://dscout.com/",
+ "title": "Show the scouts.",
+ "intro": "A spec social plan for Dscout's participant community: the people who give the feedback, on camera. Lines are from dscout.com.",
+ "slides": [
+  {
+   "k": "Spec",
+   "h": "High-fidelity *feedback.*",
+   "p": "From real people. Put them in the feed."
+  },
+  {
+   "h": "AI made building easier. *Now, decisions are piling up.*"
+  },
+  {
+   "k": "Series",
+   "h": "A day as a *scout.*",
+   "list": [
+    "The mission arrives",
+    "The phone video they record",
+    "What the team changed because of it"
+   ]
+  },
+  {
+   "h": "From question *to launch.*"
+  },
+  {
+   "k": "Weekly",
+   "h": "Scout of *the week.*",
+   "p": "One participant, one mission, one result."
+  },
+  {
+   "h": "Spot patterns without the *manual sorting.*",
+   "p": "Spec by Ethan Beirne."
+  }
+ ]
+}

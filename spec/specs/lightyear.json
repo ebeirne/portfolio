@@ -1,0 +1,37 @@
+{
+ "slug": "lightyear",
+ "co": "Lightyear",
+ "theme": "light",
+ "accent": "#5b3df5",
+ "source": "https://lightyear.ai/",
+ "title": "Telecom that runs itself.",
+ "intro": "A spec marketing coordinator plan for Lightyear: one message, carried from the event booth to the follow-up email. Lines are from lightyear.ai.",
+ "slides": [
+  {
+   "k": "Spec",
+   "h": "Telecom's system *of action.*"
+  },
+  {
+   "h": "Telecom that *runs itself.*"
+  },
+  {
+   "k": "Event kit",
+   "h": "One line, *everywhere.*",
+   "list": [
+    "Booth banner",
+    "Badge-scan follow-up",
+    "Recap post"
+   ]
+  },
+  {
+   "k": "What it covers", "h": "Procurement, inventory, *expense management.*"
+  },
+  {
+   "h": "Connect with our team in person *and virtually.*"
+  },
+  {
+   "h": "Agentic enterprise *telecom.*",
+   "p": "Spec by Ethan Beirne."
+  }
+ ]
+}
