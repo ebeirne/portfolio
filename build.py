@@ -204,8 +204,9 @@ def card(w):
 def index():
     desc = "Ethan Beirne makes hard things make sense: the words, the look, the video and the code."
     s = head(f"{NAME}", desc)
-    s += f'<section class="hero"><div class="top"><span>{NAME}</span><span><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></span></div>'
+    s += f'<section class="hero"><div class="top"><span>{NAME}</span><span><a href="#reel">Reel</a><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></span></div>'
     s += '<div class="title"><h1>I make hard things<br><i>make sense.</i></h1><p>The words, the look, the video and the code, usually by myself. Open to founding storyteller, creative and new media roles. NYC or remote.</p></div></section>'
+    s += '<section class="sec" id="reel"><div class="label">Reel, 30 seconds</div><video src="assets/reel.mp4" poster="assets/reel-poster.jpg" controls playsinline preload="metadata" style="width:100%;margin-top:28px;display:block;background:#111"></video></section>'
     s += '<section class="sec" id="work"><div class="label">Selected work, 2026</div><div class="grid">' + "".join(card(w) for w in WORK) + "</div></section>"
     s += ('<section class="about" id="about"><h3 class="fade">I find the story,<br><i>then I ship all of it.</i></h3><div class="fade">'
           "<p>I'm a builder on Long Island. I start companies and make everything people see: the pitch, the page, the video, the letter that gets a town official to write back. I write the code too, so an idea becomes a thing in days, not a deck.</p>"
