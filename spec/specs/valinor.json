@@ -1,0 +1,46 @@
+{
+ "slug": "valinor",
+ "co": "Valinor",
+ "theme": "light",
+ "accent": "#b0782a",
+ "source": "https://jobs.ashbyhq.com/valinor/7fcd7036-d5b4-4ef2-80d9-8a0fc9495b87",
+ "title": "The quiet problems.",
+ "intro": "A spec story frame for Valinor, built from the company description in its own job post (the homepage is one line today). The idea: own the word 'quiet'.",
+ "slides": [
+  {
+   "k": "Story pitch",
+   "h": "The *quiet* problems."
+  },
+  {
+   "h": "Others chase the *flashy* ones.",
+   "p": "Valinor solves the unobvious but significant ones."
+  },
+  {
+   "h": "Not one moonshot. *A constellation.*",
+   "p": "Mission-critical Product Companies on one shared backbone."
+  },
+  {
+   "k": "How it moves fast",
+   "h": "Central go-to-market. *Distributed engineering.*",
+   "mono": [
+    "Find the unmet need",
+    "Build the right-sized fix",
+    "Put it in users' hands"
+   ]
+  },
+  {
+   "big": "2024",
+   "h": "founded",
+   "p": "Backed by General Catalyst, Founders Fund, and Friends & Family Capital."
+  },
+  {
+   "k": "Content plan",
+   "h": "One quiet problem *per post.*",
+   "list": [
+    "The crack nobody noticed",
+    "Why it matters",
+    "What got built"
+   ]
+  }
+ ]
+}

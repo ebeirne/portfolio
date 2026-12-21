@@ -1,0 +1,46 @@
+{
+ "slug": "withcoverage",
+ "co": "WithCoverage",
+ "theme": "light",
+ "accent": "#3a55f5",
+ "source": "https://www.withcoverage.com/",
+ "title": "You build the future. We protect it.",
+ "intro": "A spec brand video format for WithCoverage: the homepage has six client names on one template line. This gives each one a story. Claims are from withcoverage.com.",
+ "slides": [
+  {
+   "k": "Spec",
+   "h": "You build the future. *We protect it.*"
+  },
+  {
+   "k": "Your team",
+   "h": "Four experts. *One business.*",
+   "mono": [
+    "Insurance expert",
+    "Insurance attorney",
+    "Claims manager",
+    "Loss control specialist"
+   ]
+  },
+  {
+   "h": "AI analyzes. *Experts advise.*",
+   "p": "Then they manage your risk as you grow."
+  },
+  {
+   "h": "Policies, claims and COIs, *in one place.*"
+  },
+  {
+   "k": "The gap",
+   "h": "Physical Intelligence. Gopuff. *Hungryroot.*",
+   "p": "Six clients on one template line. Each deserves a story."
+  },
+  {
+   "k": "Video format",
+   "h": "What could have gone wrong.",
+   "list": [
+    "The risk, shown not told",
+    "The coverage that handled it",
+    "The founder, back to building"
+   ]
+  }
+ ]
+}

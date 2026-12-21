@@ -1,0 +1,40 @@
+{
+ "slug": "liquid",
+ "co": "Liquid",
+ "theme": "dark",
+ "accent": "#2de0a5",
+ "source": "https://liquid.trade/",
+ "title": "Why did it move while you slept?",
+ "intro": "A spec Shorts and YouTube series for Liquid: one question traders already ask, answered in 30 seconds, including the honest part about multipliers. Claims are from liquid.trade.",
+ "slides": [
+  {
+   "k": "Shorts series pitch",
+   "h": "Why did it move *while you slept?*"
+  },
+  {
+   "h": "Markets open *24/7.*",
+   "p": "So the questions do too."
+  },
+  {
+   "k": "Episode format",
+   "h": "One question traders already ask.",
+   "list": [
+    "Hook: the chart, no intro",
+    "The answer in 30 seconds",
+    "What it means for an open position"
+   ]
+  },
+  {
+   "big": "50x",
+   "h": "multipliers, explained honestly",
+   "p": "Up to 50x means bigger wins and bigger losses. Say both, every time."
+  },
+  {
+   "h": "From Bitcoin and gold to *FX and stocks.*",
+   "p": "Hundreds of markets. One feed of answers."
+  },
+  {
+   "h": "Trade across markets, *from anywhere.*"
+  }
+ ]
+}

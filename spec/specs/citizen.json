@@ -1,0 +1,40 @@
+{
+ "slug": "citizen",
+ "co": "Citizen",
+ "theme": "dark",
+ "accent": "#ff3b30",
+ "source": "https://citizen.com/",
+ "title": "Scene first. Context second.",
+ "intro": "A spec TikTok format for Citizen's real stories: open on the live clip with no intro, then give place and time, then what happened next. Story titles are from citizen.com.",
+ "slides": [
+  {
+   "k": "TikTok series pitch",
+   "h": "The best footage on the internet is *already in the app.*"
+  },
+  {
+   "k": "Real stories",
+   "h": "Missing 10-year-old girl, *found.*"
+  },
+  {
+   "k": "Real stories",
+   "h": "Family escapes a *burning building.*"
+  },
+  {
+   "k": "Real stories",
+   "h": "Lost dog, *returned to owner.*"
+  },
+  {
+   "k": "The format",
+   "h": "Scene first. *Context second.*",
+   "list": [
+    "0 to 2s: the live clip, no intro",
+    "3 to 8s: where and when, on screen",
+    "End: what happened next"
+   ]
+  },
+  {
+   "h": "Where people *protect each other.*",
+   "p": "Real-time alerts and live video, on the free Citizen app."
+  }
+ ]
+}

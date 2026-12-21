@@ -1,0 +1,41 @@
+{
+ "slug": "novo",
+ "co": "Novo",
+ "theme": "light",
+ "accent": "#1a5cff",
+ "source": "https://www.novo.co/",
+ "title": "One owner. One afternoon back.",
+ "intro": "A spec founder-content series for Novo: film one independent business a week, starting from the chore they hate and ending with the hour Novo gave back. Every claim is from novo.co.",
+ "slides": [
+  {
+   "k": "Founder content series",
+   "h": "250,000+ independent businesses. *Film one a week.*"
+  },
+  {
+   "h": "\"No more losing an afternoon *to it.*\"",
+   "p": "Novo, on running payroll. The line every owner wants to hear."
+  },
+  {
+   "k": "Episode format",
+   "h": "One owner. One afternoon *back.*",
+   "list": [
+    "Cold open: the chore they hate",
+    "Cut: doing it in Novo, in a few taps",
+    "End: what they did with the hour"
+   ]
+  },
+  {
+   "big": "24/7",
+   "h": "fraud monitoring",
+   "p": "Show the text, the tap, the frozen card. Ten seconds of calm."
+  },
+  {
+   "h": "Banking built for *independent* businesses.",
+   "p": "So the face on camera should be an owner, not a banker."
+  },
+  {
+   "h": "Trusted by 250,000+ *independent businesses.*",
+   "p": "Every one of them is a story."
+  }
+ ]
+}
