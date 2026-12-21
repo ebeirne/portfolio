@@ -1,0 +1,34 @@
+{
+ "slug": "strava",
+ "co": "Strava",
+ "theme": "light",
+ "accent": "#fc4c02",
+ "source": "https://www.strava.com/",
+ "title": "A no BS network, in six slides.",
+ "intro": "A spec Instagram carousel for Strava, built from lines on strava.com. The idea: the brand's own voice is the design system.",
+ "slides": [
+  {
+   "k": "Spec carousel",
+   "h": "Start by *sweating.*"
+  },
+  {
+   "big": "250M+",
+   "h": "active people",
+   "p": "On Strava, for free."
+  },
+  {
+   "h": "Join for the tracking. *Stay for the community.*"
+  },
+  {
+   "h": "Track your progress and *cheer each other on.*",
+   "p": "The kudos is the content."
+  },
+  {
+   "h": "The social network for those who *strive.*"
+  },
+  {
+   "h": "A no BS *network.*",
+   "p": "Spec by Ethan Beirne. Carousels are my favorite format."
+  }
+ ]
+}

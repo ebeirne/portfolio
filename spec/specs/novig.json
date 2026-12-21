@@ -1,0 +1,40 @@
+{
+ "slug": "novig",
+ "co": "Novig",
+ "theme": "dark",
+ "accent": "#c6ff3a",
+ "source": "https://novig.com/",
+ "title": "Your parlays already have names.",
+ "intro": "A spec short-form format for Novig: the featured parlays already have names, so give each one a 15-second story. Names and features are from novig.com.",
+ "slides": [
+  {
+   "k": "Spec",
+   "h": "The prediction market built for *sports fans.*"
+  },
+  {
+   "h": "Your parlays already have *names.*",
+   "p": "\"Monday Madness.\" \"Scramble Drill.\" \"Red (Deluxe Album).\""
+  },
+  {
+   "k": "Format",
+   "h": "Every name is a *15-second story.*",
+   "list": [
+    "The name, big, on screen",
+    "Each leg on a beat",
+    "Final whistle: hit or miss"
+   ]
+  },
+  {
+   "h": "Show the order book. *Fans love a price.*",
+   "p": "Live prices, straight from the market."
+  },
+  {
+   "h": "Nights and weekends are *the feed.*",
+   "p": "Live games are when people scroll."
+  },
+  {
+   "h": "Responsible trading, *every time.*",
+   "p": "The honest line in every caption."
+  }
+ ]
+}

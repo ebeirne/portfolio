@@ -1,0 +1,35 @@
+{
+ "slug": "tomo",
+ "co": "Tomo",
+ "theme": "light",
+ "accent": "#2f6bff",
+ "source": "https://tomo.com/",
+ "title": "Low rates, no gotchas, on camera.",
+ "intro": "A spec short-form series for Tomo: the mortgage questions people are scared to ask, answered in 30 seconds with Tomo's own plain lines. Claims are from tomo.com.",
+ "slides": [
+  {
+   "k": "Series pitch",
+   "h": "Mortgage questions you're *scared* to ask.",
+   "p": "30 seconds each. On camera."
+  },
+  {
+   "h": "Low rates. *No gotchas.*"
+  },
+  {
+   "big": "0.5%",
+   "h": "less than the industry, about",
+   "p": "Tomo's own line. Say \"about\" out loud."
+  },
+  {
+   "h": "Zero lender fees on purchase *and refi.*"
+  },
+  {
+   "h": "Change your application at *2 a.m.*",
+   "p": "\"Adjust your application anytime, day or night.\""
+  },
+  {
+   "h": "\"We want you to get a great rate, *even if it's not with us.*\"",
+   "p": "The line that should close every video."
+  }
+ ]
+}

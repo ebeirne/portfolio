@@ -1,0 +1,47 @@
+{
+ "slug": "morningbrew",
+ "co": "Morning Brew",
+ "theme": "light",
+ "accent": "#f15a29",
+ "source": "https://www.morningbrew.com/",
+ "title": "Smarter in 5 minutes, produced by 6.",
+ "intro": "A spec show-graphics package idea for Morning Brew Daily: one chart per story, built from a template so the 5AM rundown is fast. The line is from morningbrew.com.",
+ "slides": [
+  {
+   "k": "Spec",
+   "h": "Become smarter in *just 5 minutes.*"
+  },
+  {
+   "k": "The rundown",
+   "h": "5 stories. *5 charts.*",
+   "list": [
+    "One number per story",
+    "One chart per number",
+    "One template for all five"
+   ]
+  },
+  {
+   "k": "The template",
+   "h": "Built the night before. *Filled at 5AM.*",
+   "mono": [
+    "Headline",
+    "Number",
+    "Chart",
+    "Source"
+   ]
+  },
+  {
+   "h": "Every day of *the week.*",
+   "p": "So the package has to be fast, not fancy."
+  },
+  {
+   "k": "Cutdowns",
+   "h": "The show, then *the clips.*",
+   "p": "Each story exports as its own vertical post."
+  },
+  {
+   "h": "Quick and *insightful.*",
+   "p": "Spec by Ethan Beirne."
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "slug": "kalshi",
+ "co": "Kalshi",
+ "theme": "dark",
+ "accent": "#00d395",
+ "source": "https://news.kalshi.com/",
+ "title": "Markets move before the news.",
+ "intro": "A spec short-form edit format for Kalshi: open on the market, then the headline that caught up. The line is from news.kalshi.com; the format is mine.",
+ "slides": [
+  {
+   "k": "Spec",
+   "h": "Markets move *before the news.*"
+  },
+  {
+   "k": "Format",
+   "h": "Market first. *Headline second.*",
+   "list": [
+    "0 to 3s: the line moving",
+    "3 to 10s: when it moved",
+    "10 to 15s: the headline, hours later"
+   ]
+  },
+  {
+   "k": "Platforms",
+   "h": "One cut. *Three feeds.*",
+   "mono": [
+    "TikTok",
+    "Reels",
+    "Shorts"
+   ]
+  },
+  {
+   "h": "The chart is *the hook.*",
+   "p": "No talking head needed."
+  },
+  {
+   "h": "Speed is the *brand.*",
+   "p": "So the edit has to be faster than the news too."
+  },
+  {
+   "h": "Markets move *before the news.*",
+   "p": "Spec by Ethan Beirne."
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "slug": "veefriends",
+ "co": "VeeFriends",
+ "theme": "light",
+ "accent": "#ff4f9a",
+ "source": "https://veefriends.com/",
+ "title": "One character at a time.",
+ "intro": "A spec content system for VeeFriends: one character per post, the same way the brand tells stories, applied to products on the shelf. Lines are from veefriends.com.",
+ "slides": [
+  {
+   "k": "Spec",
+   "h": "A universe of stories. *One character at a time.*"
+  },
+  {
+   "k": "The rule",
+   "h": "Every post *stars* someone.",
+   "p": "Not the product. The character holding it."
+  },
+  {
+   "k": "Launch week format",
+   "h": "Seven days. *Seven characters.*",
+   "list": [
+    "Day 1: the reveal, one character",
+    "Days 2 to 6: one flavor, one friend",
+    "Day 7: the whole crew on the shelf"
+   ]
+  },
+  {
+   "big": "13+",
+   "h": "comic books now available",
+   "p": "So the characters already have voices. Use them in the captions."
+  },
+  {
+   "h": "80s vending nostalgia. *90s card energy.*",
+   "p": "The look for the packaging posts, already in the brand."
+  },
+  {
+   "h": "Made for *your* go-to platforms.",
+   "p": "Instagram, TikTok, Threads. Same character, native cut."
+  }
+ ]
+}

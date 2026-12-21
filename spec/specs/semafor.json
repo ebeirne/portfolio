@@ -1,0 +1,42 @@
+{
+ "slug": "semafor",
+ "co": "Semafor",
+ "theme": "light",
+ "accent": "#e8a33a",
+ "source": "https://www.semafor.com/about",
+ "title": "Make sense of a complex world in 60 seconds.",
+ "intro": "A spec social-video format for Semafor that carries its 'exposing the architecture' idea into vertical video: what happened, what the reporter thinks, who disagrees. Quoted lines are from semafor.com/about; the format is my proposal.",
+ "slides": [
+  {
+   "k": "Spec",
+   "h": "Global trust in the media is at an *all-time low.*"
+  },
+  {
+   "h": "Single sources can't always capture *the complexity.*"
+  },
+  {
+   "k": "Proposed vertical format",
+   "h": "Show the *architecture.*",
+   "mono": [
+    "What happened",
+    "What we think",
+    "Who disagrees"
+   ]
+  },
+  {
+   "k": "Cut",
+   "h": "One story. *Three cards.* 60 seconds.",
+   "list": [
+    "0 to 20s: what happened",
+    "20 to 40s: what we think",
+    "40 to 60s: who disagrees"
+   ]
+  },
+  {
+   "h": "A global news company *at birth.*"
+  },
+  {
+   "h": "Make sense of a *complex world.*"
+  }
+ ]
+}

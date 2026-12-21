@@ -1,0 +1,32 @@
+{
+ "slug": "thatch",
+ "co": "Thatch",
+ "theme": "light",
+ "accent": "#1f7a4d",
+ "source": "https://www.thatch.com/",
+ "title": "Choose your own healthcare, the series.",
+ "intro": "A spec TikTok and Instagram series for Thatch: employees choosing their own benefits, on camera. Claims are from thatch.com.",
+ "slides": [
+  {
+   "k": "Series pitch",
+   "h": "What would *you* pick?",
+   "p": "Give a stranger a healthcare budget. Film what they choose."
+  },
+  {
+   "h": "Give every employee a budget to *choose their own healthcare.*"
+  },
+  {
+   "big": "85%+",
+   "h": "of employees pick their benefits on their own"
+  },
+  {
+   "h": "No reimbursement forms. *No waiting periods.*"
+  },
+  {
+   "h": "50+ partners with *exclusive pricing.*"
+  },
+  {
+   "h": "Building a healthcare system *people love.*"
+  }
+ ]
+}

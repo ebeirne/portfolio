@@ -1,0 +1,44 @@
+{
+ "slug": "agentio",
+ "co": "Agentio",
+ "theme": "dark",
+ "accent": "#7c6cff",
+ "source": "https://www.agentio.com/",
+ "title": "Creator media, bought like media.",
+ "intro": "A spec for Agentio's own channels: two series and three posts, built from what's already on agentio.com.",
+ "slides": [
+  {
+   "k": "Series 1 (YouTube)",
+   "h": "The team of *one.*",
+   "p": "\"500+ creator partnerships in a month with a team of one.\" Film that person's week."
+  },
+  {
+   "k": "Series 2 (LinkedIn + X)",
+   "h": "Approved or *not?*",
+   "p": "Brands approve 90% of the creators Agentio matches. Show a real match and why."
+  },
+  {
+   "k": "Post this week",
+   "h": "The first end-to-end buying platform for *creator media.*"
+  },
+  {
+   "k": "Post this week",
+   "h": "Matching. Pricing. Contracts. Payment. *Measurement.*",
+   "mono": [
+    "Matched",
+    "Priced",
+    "Signed",
+    "Paid",
+    "Measured"
+   ]
+  },
+  {
+   "k": "Post this week",
+   "h": "Measurement your *CFO approves.*",
+   "p": "A one-slide before and after: the spreadsheet, then the dashboard."
+  },
+  {
+   "h": "Every creator verified, with *real performance data.*"
+  }
+ ]
+}

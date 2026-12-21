@@ -1,0 +1,47 @@
+{
+ "slug": "dreamthree",
+ "co": "Dream Three",
+ "theme": "dark",
+ "accent": "#c9a15e",
+ "source": "https://www.dreamthree.com/",
+ "title": "Stories that enchant, cut for every screen.",
+ "intro": "A spec for how a creative technology associate could help Dream Three: one story, cut into the deck, the teaser and the post, from a template instead of from scratch. Lines are from dreamthree.com.",
+ "slides": [
+  {
+   "k": "Spec",
+   "h": "Stories that *enchant.*",
+   "p": "Dream Three, New York and Los Angeles."
+  },
+  {
+   "h": "A collective of *storymakers.*",
+   "p": "Film, series, theater, publishing and digital."
+  },
+  {
+   "k": "The job, as I read it",
+   "h": "One story. *Every format.*",
+   "mono": [
+    "Pitch deck",
+    "Teaser cutdown",
+    "Social post",
+    "Site update"
+   ]
+  },
+  {
+   "k": "How I'd do it",
+   "h": "Build the template *once.*",
+   "list": [
+    "Deck and post share one type system",
+    "Cutdowns render from one timeline",
+    "Automations handle the busywork"
+   ]
+  },
+  {
+   "h": "Elevated genre. *Prestige drama.*",
+   "p": "So the deck should look like the show."
+  },
+  {
+   "h": "Awakening *wonder.*",
+   "p": "Spec by Ethan Beirne. I build my own video and design tools in Python."
+  }
+ ]
+}

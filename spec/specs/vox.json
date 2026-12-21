@@ -1,0 +1,45 @@
+{
+ "slug": "vox",
+ "co": "Vox Media",
+ "theme": "dark",
+ "accent": "#ffd400",
+ "source": "https://www.voxmedia.com/",
+ "title": "Where influence sparks action, cut for social.",
+ "intro": "A spec quick-turn social edit plan for branded content: one long piece, three cuts, same day. The line is from voxmedia.com; the workflow is mine.",
+ "slides": [
+  {
+   "k": "Spec",
+   "h": "Where influence *sparks action.*"
+  },
+  {
+   "k": "Quick turn",
+   "h": "One piece. *Three cuts.* Same day.",
+   "mono": [
+    "9:16, 15s",
+    "1:1, 30s",
+    "16:9, 60s"
+   ]
+  },
+  {
+   "k": "The order",
+   "h": "Hook first, *always.*",
+   "list": [
+    "Find the best 3 seconds",
+    "Build backward from it",
+    "Captions burned in, brand safe"
+   ]
+  },
+  {
+   "h": "Premium means *nothing* feels rushed.",
+   "p": "Even when it was."
+  },
+  {
+   "k": "My tooling",
+   "h": "Silence cut. Loudness set. *Before I touch it.*",
+   "p": "My own Python pipeline does the first pass."
+  },
+  {
+   "h": "Premium advertising, *native to the feed.*"
+  }
+ ]
+}
