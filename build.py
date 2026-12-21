@@ -254,3 +254,25 @@ for i, w in enumerate(WORK):
 for p in [ROOT / "index.html", *(ROOT / "work").glob("*.html")]:
     assert "\u2014" not in p.read_text(encoding="utf-8"), p
 print("built", 1 + len(WORK), "pages")
+
+# ---- unlisted spec pages (one per application), linked only from applications ----
+SPECS = [
+ dict(slug="kai", co="k-ID", title="Kai in 20 seconds",
+  intro="A spec ad for Kai's first campaign. The moment that makes it click: the same game, three players, and the features switching on their own. Every claim and feature state comes from Kai's own page.",
+  body='<video src="media/kai-spec.mp4" controls playsinline preload="metadata" style="max-height:86vh;display:block;margin:0 auto;background:#111"></video>'),
+ dict(slug="forgepoint", co="Forgepoint", title="Your pricing lives in RE: RE: FW: pricing?",
+  intro="A spec LinkedIn carousel for job shops. It opens on a line any estimator will recognise, then lets Frank answer it. Every claim is from forgepoint.ai.",
+  body='<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px">' + "".join(f'<img src="media/fp-slide-{i}.jpg" style="width:100%">' for i in range(1,7)) + '</div><p style="margin-top:20px"><a href="media/forgepoint-spec-carousel.pdf">Download as a LinkedIn PDF carousel</a></p>'),
+ dict(slug="thera", co="Thera", title="Your best line is halfway down the page.",
+  intro="A spec homepage rewrite and a repeatable short-form format, from Thera's own site as of December 20, 2026.",
+  body='<img src="media/thera-spec.png" style="width:100%;max-width:816px;display:block;background:#fff"><p style="margin-top:20px"><a href="media/thera-spec.pdf">Download the PDF</a></p>'),
+]
+for sp in SPECS:
+    s = f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>{e(sp["title"])} / spec for {e(sp["co"])}</title>{FONTS}<link rel="stylesheet" href="../style.css"></head><body>'
+    s += f'<div class="top"><a href="../index.html" style="margin:0">{NAME}</a><span><a href="../index.html#work">Portfolio</a><a href="../index.html#contact">Contact</a></span></div>'
+    s += f'<section class="case-hero"><div class="label">Spec for {e(sp["co"])} &nbsp; December 2026</div><h1 style="font-size:clamp(44px,6vw,88px)">{e(sp["title"])}</h1><p class="lede">{e(sp["intro"])}</p></section>'
+    s += f'<section class="media" style="display:block">{sp["body"]}</section>'
+    s += f'<section class="block"><div class="label">Note</div><div class="body">Spec work by me. Not made for, commissioned or approved by {e(sp["co"])}. Made to show how I would approach the role.</div></section>'
+    s += '</body></html>'
+    (ROOT / "spec" / f'{sp["slug"]}.html').write_text(s, encoding="utf-8")
+print("spec pages", len(SPECS))
