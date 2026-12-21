@@ -1,0 +1,44 @@
+{
+ "slug": "sleeper",
+ "co": "Sleeper",
+ "theme": "dark",
+ "accent": "#19e3b1",
+ "source": "https://sleeper.com/",
+ "title": "Chopped Leagues, explained in 15 seconds.",
+ "intro": "A spec AI-video series for Sleeper: one recurring AI host, one game per clip. Game names are from sleeper.com; the character idea is mine.",
+ "slides": [
+  {
+   "k": "AI video series",
+   "h": "Chopped Leagues, explained in *15 seconds.*"
+  },
+  {
+   "k": "The idea",
+   "h": "One host. One game. *One clip.*",
+   "p": "The same AI character every episode, so people come back for them."
+  },
+  {
+   "k": "Season 1",
+   "h": "Five games.",
+   "list": [
+    "Chopped Leagues",
+    "Bracket Mania",
+    "Football Survivor",
+    "Football Pick'em",
+    "Fantasy Basketball"
+   ]
+  },
+  {
+   "k": "The rule",
+   "h": "Rules in the first *3 seconds.*",
+   "p": "Then the moment that makes you want to play."
+  },
+  {
+   "k": "Consistency",
+   "h": "Same face. Same voice. *Every clip.*",
+   "p": "I already run a faceless page with one consistent character."
+  },
+  {
+   "h": "Play *Sleeper.*"
+  }
+ ]
+}

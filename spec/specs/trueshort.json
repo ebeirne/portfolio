@@ -1,0 +1,44 @@
+{
+ "slug": "trueshort",
+ "co": "TrueShort",
+ "theme": "dark",
+ "accent": "#ff2d55",
+ "source": "https://www.trueshort.com/",
+ "title": "Made for your phone. Made how?",
+ "intro": "A spec behind-the-scenes format for TrueShort: one scene in three passes, Blender blocking to AI finish. The workflow is my own; the product line is from trueshort.com.",
+ "slides": [
+  {
+   "k": "Behind-the-scenes series",
+   "h": "Made for your phone. *Made how?*"
+  },
+  {
+   "h": "Original movies and series, made *for your phone.*",
+   "p": "From trueshort.com."
+  },
+  {
+   "k": "One scene",
+   "h": "Three passes.",
+   "mono": [
+    "Blocking in Blender",
+    "Camera and light",
+    "AI finish pass"
+   ]
+  },
+  {
+   "k": "Vertical from frame one",
+   "h": "Not a crop of a wide shot.",
+   "list": [
+    "9:16 blocking",
+    "Same face, shot to shot",
+    "Every pass saved as a template"
+   ]
+  },
+  {
+   "h": "People trust what they *see being made.*"
+  },
+  {
+   "h": "Only on *TrueShort.*",
+   "p": "Spec by Ethan Beirne. I work in Blender and Python."
+  }
+ ]
+}

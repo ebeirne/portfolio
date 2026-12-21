@@ -1,0 +1,35 @@
+{
+ "slug": "adaption",
+ "co": "Adaption",
+ "theme": "dark",
+ "accent": "#c8ff3a",
+ "source": "https://www.adaptionlabs.ai/",
+ "title": "Nobody collected the data. So make it.",
+ "intro": "A spec carousel for Adaption's launch content: start from the problem every model team has (the data doesn't exist yet), then show the proof. Every claim is from adaptionlabs.ai.",
+ "slides": [
+  {
+   "k": "Spec carousel",
+   "h": "Nobody collected the data. *So make it.*"
+  },
+  {
+   "h": "Generate new data *where none exists.*",
+   "p": "For the tasks, domains and languages nobody collected."
+  },
+  {
+   "big": "242",
+   "h": "languages, localized to region"
+  },
+  {
+   "big": "82%",
+   "h": "average improvement in data quality"
+  },
+  {
+   "h": "Not a model you rent. A model that *keeps adapting.*",
+   "p": "Training, data and continuous learning, one platform."
+  },
+  {
+   "h": "Own intelligence that *keeps adapting.*",
+   "p": "Growth test: run this as 3 hooks, keep the winner."
+  }
+ ]
+}

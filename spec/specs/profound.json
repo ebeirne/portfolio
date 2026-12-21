@@ -1,0 +1,35 @@
+{
+ "slug": "profound",
+ "co": "Profound",
+ "theme": "dark",
+ "accent": "#5b7cff",
+ "source": "https://www.tryprofound.com/",
+ "title": "Your next customer isn't a person.",
+ "intro": "A spec carousel that explains B2A in six slides, since the homepage uses the term before defining it. Every claim is from tryprofound.com.",
+ "slides": [
+  {
+   "k": "Spec carousel",
+   "h": "Your next customer *isn't a person.*"
+  },
+  {
+   "k": "B2A",
+   "h": "Business-to-agent.",
+   "p": "Marketing to agents requires a new approach."
+  },
+  {
+   "h": "Analyze billions of *real* user conversations.",
+   "p": "And understand the intent behind them."
+  },
+  {
+   "h": "It finds the work, drafts it, and *pings you.*",
+   "p": "Your AI Marketer, waiting for approval."
+  },
+  {
+   "h": "Trusted by *a third* of the Fortune 100."
+  },
+  {
+   "h": "The B2A marketing platform *to win.*",
+   "p": "Format: one AI answer a week, before and after."
+  }
+ ]
+}

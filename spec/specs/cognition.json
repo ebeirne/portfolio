@@ -1,0 +1,41 @@
+{
+ "slug": "cognition",
+ "co": "Cognition",
+ "theme": "dark",
+ "accent": "#41d6a3",
+ "source": "https://cognition.com/",
+ "title": "What do engineers do when Devin writes the code?",
+ "intro": "A spec carousel for Cognition's social accounts: lead with the engineer, not the leaderboard. Every claim is from cognition.com.",
+ "slides": [
+  {
+   "k": "Spec carousel",
+   "h": "What do engineers do when *Devin* writes the code?"
+  },
+  {
+   "h": "They work more like *architects.*",
+   "p": "Strategizing, designing systems, solving problems."
+  },
+  {
+   "k": "And the rest",
+   "h": "Agents handle the *repetitive* work.",
+   "p": "The tickets nobody wanted anyway."
+  },
+  {
+   "big": "$1B",
+   "h": "annualized revenue run rate",
+   "p": "Cognition, September 2026."
+  },
+  {
+   "k": "The format",
+   "h": "Show the engineer, *not the leaderboard.*",
+   "list": [
+    "One engineer, one week",
+    "What they stopped doing",
+    "What they built instead"
+   ]
+  },
+  {
+   "h": "Devin. The first autonomous *software engineer.*"
+  }
+ ]
+}

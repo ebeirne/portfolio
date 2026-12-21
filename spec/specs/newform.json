@@ -1,0 +1,40 @@
+{
+ "slug": "newform",
+ "co": "NewForm",
+ "theme": "light",
+ "accent": "#ff3b1f",
+ "source": "https://www.newform.com/",
+ "title": "Every ad teaches the next one.",
+ "intro": "A spec carousel that tells NewForm's loop in six slides, for founders who don't know what 'creative intelligence' means yet. Every claim is from newform.com.",
+ "slides": [
+  {
+   "k": "Spec carousel",
+   "h": "Every ad teaches *the next one.*"
+  },
+  {
+   "k": "The loop",
+   "h": "Make. Test. Learn. *Brief again.*",
+   "mono": [
+    "Brand + compliance",
+    "Performance data",
+    "Creative strategy",
+    "Next batch starts smarter"
+   ]
+  },
+  {
+   "h": "Winners become *the next brief.*",
+   "p": "Not a report. The next round of ads."
+  },
+  {
+   "h": "Creatives embedded *with your team.*",
+   "p": "NewForm calls it forward-deployed creative."
+  },
+  {
+   "h": "Software for your team. Or a team to *do it for you.*",
+   "p": "Analytics and testing, or in-house strategy and production."
+  },
+  {
+   "h": "More great ads. *Every week.*"
+  }
+ ]
+}

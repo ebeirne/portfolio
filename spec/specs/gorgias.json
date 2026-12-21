@@ -1,0 +1,45 @@
+{
+ "slug": "gorgias",
+ "co": "Gorgias",
+ "theme": "light",
+ "accent": "#ff5a36",
+ "source": "https://www.gorgias.com/",
+ "title": "Every support ticket is a story.",
+ "intro": "A spec social series for Gorgias: one real conversation a week, told start to finish, so the homepage's best idea (AI handles the routine, people own the moments) shows up as a story instead of a stat. Every claim is from gorgias.com.",
+ "slides": [
+  {
+   "k": "Social series pitch",
+   "h": "Every support ticket is a *story.*",
+   "p": "A weekly series: one conversation, start to finish."
+  },
+  {
+   "k": "Act 1: the routine",
+   "h": "\"Where's my order?\"",
+   "p": "AI handles the routine. Pre-trained on 1B+ conversations."
+  },
+  {
+   "k": "Act 2: the moment",
+   "h": "Then a customer wants to *cancel.*",
+   "p": "Your team owns the moments that matter."
+  },
+  {
+   "k": "Act 3: the save",
+   "h": "Cancel, discount or upsell, *inside* the conversation.",
+   "p": "With the Shopify order already on screen."
+  },
+  {
+   "big": "$500M+",
+   "h": "revenue driven through conversations",
+   "p": "Across 17,000+ ecommerce brands."
+  },
+  {
+   "k": "The format",
+   "h": "One conversation a week. *30 seconds.*",
+   "list": [
+    "Hook: the customer's first message",
+    "Turn: the moment AI hands off",
+    "Payoff: what it was worth"
+   ]
+  }
+ ]
+}

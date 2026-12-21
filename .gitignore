@@ -2,3 +2,4 @@ preview/
 directions/
 __pycache__/
 reel/tmp/
+spec/media/_sheet-*

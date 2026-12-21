@@ -1,0 +1,41 @@
+{
+ "slug": "rilla",
+ "co": "Rilla",
+ "theme": "light",
+ "accent": "#ff6a13",
+ "source": "https://www.rilla.com/",
+ "title": "From 6 ridealongs a week to 30.",
+ "intro": "A spec street series for Rilla: 45 seconds in the truck with a sales manager. Every number and quote is from rilla.com.",
+ "slides": [
+  {
+   "k": "Street series pitch",
+   "h": "*6* ridealongs a week. Then *25 to 30.*",
+   "p": "Chris Masterson, Sales Manager at Cardinal HVAC."
+  },
+  {
+   "h": "\"I do ridealongs *while driving.*\"",
+   "p": "Tim Hissam, on rilla.com."
+  },
+  {
+   "big": "+40%",
+   "h": "average increase in close rates"
+  },
+  {
+   "big": "+17%",
+   "h": "average increase in ticket price"
+  },
+  {
+   "h": "5,000 virtual ridealongs in *30 days.*",
+   "p": "With 130 technicians. Ken Midgett, VP of Talent."
+  },
+  {
+   "k": "The format",
+   "h": "45 seconds in the truck.",
+   "list": [
+    "Cold open: the windshield",
+    "The clip the manager coached",
+    "What changed on the next appointment"
+   ]
+  }
+ ]
+}

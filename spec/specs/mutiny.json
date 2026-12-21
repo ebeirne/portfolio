@@ -1,0 +1,44 @@
+{
+ "slug": "mutiny",
+ "co": "Mutiny",
+ "theme": "dark",
+ "accent": "#8b6cff",
+ "source": "https://www.mutinyhq.com/",
+ "title": "The call ended 4 minutes ago.",
+ "intro": "A spec carousel and video format for Mutiny's notetaker, told from the rep's side of the call: before, during and after. Every product claim is from mutinyhq.com.",
+ "slides": [
+  {
+   "k": "Spec carousel",
+   "h": "The call ended *4 minutes ago.*",
+   "p": "Has anyone sent the follow-up?"
+  },
+  {
+   "k": "During",
+   "h": "No bot in the meeting.",
+   "p": "Mutiny records every call without a bot."
+  },
+  {
+   "k": "Before",
+   "h": "It already *remembers* the account.",
+   "p": "Prep is written before you join."
+  },
+  {
+   "k": "After",
+   "h": "Follow-ups, done the way *you* would.",
+   "p": "Not a transcript. The next step."
+  },
+  {
+   "k": "The video format",
+   "h": "Shot from the rep's chair.",
+   "list": [
+    "Before: the prep doc is already there",
+    "During: nobody asks who the bot is",
+    "After: the follow-up is drafted"
+   ]
+  },
+  {
+   "h": "The notetaker that works your *deals.*",
+   "p": "Spec by a builder who edits video with his own Python pipeline."
+  }
+ ]
+}

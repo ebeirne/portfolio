@@ -267,7 +267,13 @@ SPECS = [
   intro="A spec homepage rewrite and a repeatable short-form format, from Thera's own site as of December 20, 2026.",
   body='<img src="media/thera-spec.png" style="width:100%;max-width:816px;display:block;background:#fff"><p style="margin-top:20px"><a href="media/thera-spec.pdf">Download the PDF</a></p>'),
 ]
+import json as _json
+for f in sorted((ROOT / "spec" / "specs").glob("*.json")):
+    j = _json.loads(f.read_text(encoding="utf-8")); n = len(j["slides"])
+    SPECS.append(dict(slug=j["slug"], co=j["co"], title=j["title"], intro=j["intro"],
+      body='<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px">' + "".join(f'<img src="media/{j["slug"]}-{i}.jpg" style="width:100%" alt="Slide {i}">' for i in range(1, n + 1)) + f'</div><p style="margin-top:20px"><a href="media/{j["slug"]}-carousel.pdf">Download as a PDF carousel</a> &nbsp; <a href="{j["source"]}" target="_blank" rel="noopener">Source: {e(j["source"])}</a></p>'))
 for sp in SPECS:
+    for k in ("title", "intro"): assert "\u2014" not in sp[k], sp["slug"]
     s = f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>{e(sp["title"])} / spec for {e(sp["co"])}</title>{FONTS}<link rel="stylesheet" href="../style.css"></head><body>'
     s += f'<div class="top"><a href="../index.html" style="margin:0">{NAME}</a><span><a href="../index.html#work">Portfolio</a><a href="../index.html#contact">Contact</a></span></div>'
     s += f'<section class="case-hero"><div class="label">Spec for {e(sp["co"])} &nbsp; December 2026</div><h1 style="font-size:clamp(44px,6vw,88px)">{e(sp["title"])}</h1><p class="lede">{e(sp["intro"])}</p></section>'

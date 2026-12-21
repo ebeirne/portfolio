@@ -1,0 +1,41 @@
+{
+ "slug": "conveo",
+ "co": "Conveo",
+ "theme": "light",
+ "accent": "#2f5bff",
+ "source": "https://www.conveo.ai/",
+ "title": "Your time to why, in days.",
+ "intro": "A spec hero rewrite for Conveo. The strongest line on the site ('time to why') sits under a headline that takes two reads. This moves it to the top and lets the proof follow. Every claim is from conveo.ai.",
+ "slides": [
+  {
+   "k": "Today's headline",
+   "h": "Research-grade consumer understanding infrastructure.",
+   "p": "True. But it takes a second read."
+  },
+  {
+   "k": "Proposed headline",
+   "h": "Your *time to why,* cut from weeks to days.",
+   "p": "It's already on the page. Just lower down."
+  },
+  {
+   "k": "Why it works",
+   "h": "Real people. Real interviews. *Moderated by AI.*",
+   "p": "Conveo's AI moderator interviews real people."
+  },
+  {
+   "k": "The difference",
+   "h": "Other AI research tools give *answers.*",
+   "p": "Conveo builds understanding."
+  },
+  {
+   "k": "The compounding",
+   "h": "Every interview makes the next answer *better.*",
+   "p": "Ask a question, and it answers from what your organization already knows."
+  },
+  {
+   "big": "400+",
+   "h": "enterprise teams",
+   "p": "Studies end. The understanding stays."
+  }
+ ]
+}
